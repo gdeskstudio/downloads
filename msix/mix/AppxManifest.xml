@@ -8,7 +8,7 @@
   <Identity
     Name="GDeskStudio.GDeskMix"
     Publisher="CN=14ACD576-7DA9-41FE-BD62-10DDA39CD595"
-    Version="1.1.3.0"
+    Version="1.1.4.0"
     ProcessorArchitecture="x64" />
 
   <Properties>
